@@ -1,0 +1,44 @@
+{
+  "name": "multi-tenant-saas-backend",
+  "version": "0.1.0",
+  "description": "Multi-tenant SaaS backend boilerplate (Fastify, Node.js, PostgreSQL, Redis, RabbitMQ, TypeORM, Awilix).",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "test": "jest test/unit",
+    "test:unit": "jest test/unit",
+    "test:integration": "jest test/integration",
+    "test:e2e": "jest test/e2e"
+  },
+  "dependencies": {
+    "fastify": "^4.25.0",
+    "@fastify/swagger": "^8.12.0",
+    "@fastify/swagger-ui": "^1.8.0",
+    "@fastify/helmet": "^11.0.0",
+    "@fastify/cors": "^8.3.0",
+    "@fastify/rate-limit": "^8.0.0",
+    "@fastify/cookie": "^9.0.0",
+    "@fastify/redis": "^6.1.0",
+    "@fastify/metrics": "^9.0.0",
+    "dotenv": "^16.3.0",
+    "awilix": "^8.0.0",
+    "winston": "^3.10.0",
+    "jsonwebtoken": "^9.0.0",
+    "bcryptjs": "^2.4.3",
+    "ioredis": "^5.3.0",
+    "typeorm": "^0.3.17",
+    "pg": "^8.11.0",
+    "amqplib": "^0.10.3",
+    "ajv": "^8.12.0"
+  },
+  "devDependencies": {
+    "jest": "^29.6.0",
+    "supertest": "^6.3.3",
+    "nodemon": "^3.0.1",
+    "cross-env": "^7.0.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
